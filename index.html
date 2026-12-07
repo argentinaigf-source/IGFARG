@@ -134,8 +134,12 @@
         <!-- Hero Section -->
         <section id="inicio" class="bg-primary text-white">
             <div class="container mx-auto px-6 py-24 text-center">
-                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">Foro de Gobernanza de Internet</h1>
-                <p class="mt-4 text-xl md:text-2xl font-light max-w-3xl mx-auto">Un espacio de diálogo multisectorial, abierto e inclusivo para el futuro de Internet en Argentina.</p>
+                <!-- Logo 2026: el contenedor recorta el margen transparente del PNG original (1081x1081) -->
+                <div id="hero-logo" class="mx-auto w-64 sm:w-80 md:w-[26rem] overflow-hidden" style="aspect-ratio: 751 / 557;">
+                    <img src="logo2026web.png" alt="IGF Argentina - Foro de Gobernanza de Internet" style="width: 143.94%; max-width: none; margin-left: -21.97%; margin-top: -34.89%;" onerror="document.getElementById('hero-logo').style.display='none';document.getElementById('hero-title').classList.remove('sr-only');">
+                </div>
+                <h1 id="hero-title" class="sr-only text-4xl md:text-6xl font-extrabold leading-tight">Foro de Gobernanza de Internet</h1>
+                <p class="mt-8 text-xl md:text-2xl font-light max-w-3xl mx-auto">Un espacio de diálogo multisectorial, abierto e inclusivo para el futuro de Internet en Argentina.</p>
                 <div class="mt-8 flex flex-wrap justify-center gap-4">
                     <a href="#comite" class="bg-transparent border-2 border-white text-white font-bold py-3 px-8 rounded-full hover:bg-white hover:text-primary transition transform hover:scale-105">
                         Conocé al comité
@@ -163,39 +167,39 @@
                     <span class="bg-primary/10 text-primary font-bold px-4 py-1.5 rounded-full text-xs uppercase tracking-wider">Plan de Acción</span>
                     <h2 class="text-3xl md:text-5xl font-extrabold text-primary mt-4">IGF Argentina 2026</h2>
                     <p class="text-gray-600 mt-4 max-w-2xl mx-auto text-lg">
-                        Descubrí las mesas de trabajo y los tracks especializados que impulsamos de forma federal e inclusiva para este año.
+                        Descubrí las mesas de trabajo y los ejes especializados que impulsamos de forma federal e inclusiva para este año.
                     </p>
                 </div>
 
-                <!-- Grid de Resumen de Tracks 2026 -->
+                <!-- Grid de Resumen de Ejes 2026 -->
                 <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch mb-16">
                     
-                    <!-- Resumen Track Parlamentario -->
+                    <!-- Resumen Eje Parlamentario -->
                     <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-100 flex flex-col justify-between hover:shadow-lg transition">
                         <div>
                             <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-primary mb-6">
                                 <i class="fas fa-landmark text-2xl"></i>
                             </div>
-                            <h3 class="text-xl font-bold text-gray-800 mb-4">Track Parlamentario</h3>
+                            <h3 class="text-xl font-bold text-gray-800 mb-4">Eje Parlamentario</h3>
                             <p class="text-gray-600 leading-relaxed text-sm">
                                 Espacio legislativo clave consolidado como puente fundamental de diálogo multipartito para construir marcos normativos consistentes, éticos y adaptados a los retos de la red en Argentina.
                             </p>
                         </div>
                         <div class="mt-8 pt-4 border-t border-gray-100 text-xs text-primary font-semibold flex items-center">
                             <span class="inline-block w-2.5 h-2.5 rounded-full bg-green-500 mr-2 animate-pulse"></span>
-                            Track activo y en marcha
+                            Eje activo y en marcha
                         </div>
                     </div>
 
-                    <!-- Resumen Track Judicial -->
+                    <!-- Resumen Eje Judicial -->
                     <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-100 flex flex-col justify-between hover:shadow-lg transition">
                         <div>
                             <div class="w-12 h-12 rounded-xl bg-purple-50 flex items-center justify-center text-purple-600 mb-6">
                                 <i class="fas fa-gavel text-2xl"></i>
                             </div>
-                            <h3 class="text-xl font-bold text-gray-800 mb-4">Track Judicial</h3>
+                            <h3 class="text-xl font-bold text-gray-800 mb-4">Eje Judicial</h3>
                             <p class="text-gray-600 leading-relaxed text-sm">
-                                Se encuentra trabajando un Track Judicial compuesto por destacados especialistas de primer nivel. Un espacio clave para analizar la jurisprudencia digital y la protección de datos.
+                                Se encuentra trabajando un Eje Judicial compuesto por destacados especialistas de primer nivel. Un espacio clave para analizar la jurisprudencia digital y la protección de datos.
                             </p>
                         </div>
                         <div class="mt-8 pt-4 border-t border-gray-100 text-xs text-purple-600 font-semibold flex items-center">
@@ -204,13 +208,13 @@
                         </div>
                     </div>
 
-                    <!-- Resumen Track Juventud -->
+                    <!-- Resumen Eje de Jóvenes -->
                     <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-100 flex flex-col justify-between hover:shadow-lg transition">
                         <div>
                             <div class="w-12 h-12 rounded-xl bg-emerald-50 flex items-center justify-center text-emerald-600 mb-6">
                                 <i class="fas fa-child text-2xl"></i>
                             </div>
-                            <h3 class="text-xl font-bold text-gray-800 mb-4">Track Juventud</h3>
+                            <h3 class="text-xl font-bold text-gray-800 mb-4">Eje de Jóvenes</h3>
                             <p class="text-gray-600 leading-relaxed text-sm">
                                 Impulsando la participación federal y el liderazgo digital de los jóvenes en procesos nacionales, regionales y globales de toma de decisiones sobre Internet.
                             </p>
@@ -223,20 +227,20 @@
 
                 </div>
 
-                <!-- BLOQUES AMPLIADOS EN PARALELO: TRACK PARLAMENTARIO & TRACK JUVENTUD -->
+                <!-- BLOQUES AMPLIADOS EN PARALELO: EJE PARLAMENTARIO & EJE DE JÓVENES -->
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch mb-12">
                     
-                    <!-- Tarjeta Grande 1: Track Parlamentario Convocatoria -->
+                    <!-- Tarjeta Grande 1: Eje Parlamentario Convocatoria -->
                     <div class="bg-white rounded-3xl p-8 md:p-10 shadow-xl border border-gray-100 flex flex-col justify-between h-full hover:shadow-2xl transition duration-300">
                         <div class="space-y-6">
                             <div class="flex items-center space-x-3 text-primary">
                                 <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-primary">
                                     <i class="fas fa-landmark text-2xl"></i>
                                 </div>
-                                <h3 class="text-2xl font-extrabold text-gray-800">Track Parlamentario 2026</h3>
+                                <h3 class="text-2xl font-extrabold text-gray-800">Eje Parlamentario 2026</h3>
                             </div>
                             <p class="text-gray-600 text-sm leading-relaxed">
-                                Continúa en marcha nuestro track legislativo clave. Este espacio se consolida como puente fundamental de diálogo multipartito para construir marcos normativos consistentes, éticos y adaptados a los retos que impone el desarrollo digital en el país.
+                                Continúa en marcha nuestro eje legislativo clave. Este espacio se consolida como puente fundamental de diálogo multipartito para construir marcos normativos consistentes, éticos y adaptados a los retos que impone el desarrollo digital en el país.
                             </p>
                             
                             <div class="bg-blue-50/60 p-6 rounded-2xl border-l-4 border-primary">
@@ -260,17 +264,17 @@
                         </div>
                     </div>
 
-                    <!-- Tarjeta Grande 2: Track Juventud Convocatoria -->
+                    <!-- Tarjeta Grande 2: Eje de Jóvenes Convocatoria -->
                     <div class="bg-white rounded-3xl p-8 md:p-10 shadow-xl border border-gray-100 flex flex-col justify-between h-full hover:shadow-2xl transition duration-300">
                         <div class="space-y-6">
                             <div class="flex items-center space-x-3 text-emerald-600">
                                 <div class="w-12 h-12 rounded-xl bg-emerald-50 flex items-center justify-center text-emerald-600">
                                     <i class="fas fa-child text-2xl"></i>
                                 </div>
-                                <h3 class="text-2xl font-extrabold text-gray-800">Track Juventud Argentina 2026</h3>
+                                <h3 class="text-2xl font-extrabold text-gray-800">Eje de Jóvenes 2026</h3>
                             </div>
                             <p class="text-gray-600 text-sm leading-relaxed">
-                                ¿Tenés entre 18 y 35 años? ¿Te interesan Internet, la tecnología y el futuro digital? El Track Juventud Argentina abre su convocatoria para que seas parte de los debates sobre gobernanza de Internet a nivel nacional, regional y global.
+                                ¿Tenés entre 18 y 35 años? ¿Te interesan Internet, la tecnología y el futuro digital? El Eje de Jóvenes abre su convocatoria para que seas parte de los debates sobre gobernanza de Internet a nivel nacional, regional y global.
                             </p>
                             
                             <div class="bg-emerald-50/30 p-6 rounded-2xl border-l-4 border-emerald-500">
@@ -820,118 +824,6 @@
         </div>
     </footer>
 
-    <!-- MODAL INFORMATIVO: JORNADA ANUAL Y CONVOCATORIAS 2026 -->
-    <div id="fecha-modal" class="fixed inset-0 bg-black/80 z-[60] flex items-center justify-center p-4 sm:p-6 hidden modal-enter overflow-y-auto backdrop-blur-sm">
-        <div class="bg-white rounded-3xl shadow-2xl w-full max-w-2xl mx-auto overflow-hidden relative border border-blue-100 my-auto">
-            <!-- Botón Cerrar Superior -->
-            <button id="close-fecha-btn" class="absolute top-4 right-4 bg-gray-100 hover:bg-gray-200 text-gray-600 rounded-full w-9 h-9 flex items-center justify-center transition-colors z-10 focus:outline-none" aria-label="Cerrar aviso">
-                <i class="fas fa-times text-base"></i>
-            </button>
-            
-            <div class="p-6 md:p-8 max-h-[88vh] overflow-y-auto">
-                <!-- Badge superior -->
-                <div class="text-center">
-                    <div class="inline-flex items-center gap-2 bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider mb-3">
-                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                        ¡Inscripciones Abiertas 2026!
-                    </div>
-                    
-                    <h3 class="text-2xl md:text-3xl font-extrabold text-primary mb-1 leading-tight">
-                        Jornada Anual IGF Argentina 2026
-                    </h3>
-                    <p class="text-gray-500 text-xs md:text-sm font-medium mb-4">
-                        Foro de Gobernanza de Internet de Argentina · Diálogo Abierto, Plural y Multiactor
-                    </p>
-                </div>
-
-                <!-- Tarjeta destacada con Fecha, Horario y Nueva Sede UdeSA -->
-                <div class="bg-gradient-to-br from-blue-50/80 via-white to-slate-50 border border-blue-200/80 rounded-2xl p-4 md:p-5 mb-5 shadow-sm text-center">
-                    <div class="flex flex-wrap items-center justify-center gap-3 text-sm font-bold text-gray-800 mb-2">
-                        <span class="inline-flex items-center gap-1.5 text-primary bg-white px-3 py-1 rounded-full shadow-xs border border-blue-100">
-                            <i class="far fa-calendar-alt text-primary"></i> Lunes 19 de Octubre de 2026
-                        </span>
-                        <span class="inline-flex items-center gap-1.5 text-gray-700 bg-white px-3 py-1 rounded-full shadow-xs border border-gray-200">
-                            <i class="far fa-clock text-primary"></i> 09:00 a 17:00 hs
-                        </span>
-                    </div>
-                    <div class="mt-2">
-                        <a href="https://share.google/GAtOJhJCmG5jwFL6m" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs md:text-sm font-bold text-primary hover:text-blue-800 bg-blue-100/60 hover:bg-blue-100 px-4 py-2 rounded-xl transition border border-primary/20 shadow-xs">
-                            <i class="fas fa-location-dot text-red-500"></i> Universidad de San Andrés - Sede Riobamba <i class="fas fa-arrow-up-right-from-square text-[10px] text-primary/70"></i>
-                        </a>
-                        <span class="text-[11px] text-gray-500 block mt-1">Hacé clic para ver la ubicación en el mapa</span>
-                    </div>
-                </div>
-
-                <div class="text-xs md:text-sm text-gray-600 space-y-3 leading-relaxed mb-6">
-                    <p>
-                        La jornada busca reunir voces de la <strong>sociedad civil, academia, comunidad técnica, sector privado, sector público y juventud</strong>, promoviendo un diálogo multiactor sobre los retos estratégicos de la red.
-                    </p>
-                    
-                    <!-- Temáticas Sugeridas -->
-                    <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100">
-                        <p class="font-bold text-gray-800 text-xs uppercase tracking-wider mb-2.5 text-center sm:text-left">
-                            <i class="fas fa-compass text-primary mr-1"></i> Temáticas de esta edición:
-                        </p>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-gray-700">
-                            <div class="flex items-start gap-2 bg-white p-2 rounded-lg border border-gray-100 shadow-2xs">
-                                <span>🤖</span>
-                                <span><strong>Inteligencia Artificial:</strong> innovación, regulación y derechos</span>
-                            </div>
-                            <div class="flex items-start gap-2 bg-white p-2 rounded-lg border border-gray-100 shadow-2xs">
-                                <span>🛡️</span>
-                                <span><strong>Ciberseguridad:</strong> amenazas, infraestructura crítica y confianza digital</span>
-                            </div>
-                            <div class="flex items-start gap-2 bg-white p-2 rounded-lg border border-gray-100 shadow-2xs">
-                                <span>📢</span>
-                                <span><strong>Medios y Plataformas:</strong> desinformación y sostenibilidad</span>
-                            </div>
-                            <div class="flex items-start gap-2 bg-white p-2 rounded-lg border border-gray-100 shadow-2xs">
-                                <span>🔐</span>
-                                <span><strong>Gobernanza de Datos:</strong> privacidad y soberanía digital</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- SECCIÓN DE INSCRIPCIÓN -->
-                <div class="space-y-3 mb-6">
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-gray-500 text-center">
-                        Inscripción al Evento
-                    </h4>
-                    
-                    <!-- Formulario Asistentes Generales (ACTIVO) -->
-                    <div id="card-form-asistentes" class="bg-amber-50/70 border-2 border-amber-500/30 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-sm">
-                        <div class="text-center sm:text-left">
-                            <div class="flex items-center justify-center sm:justify-start gap-2">
-                                <span class="font-bold text-gray-900 text-sm">Inscripción para Asistentes y Público General</span>
-                                <span class="bg-amber-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Abierto</span>
-                            </div>
-                            <p class="text-xs text-gray-600 mt-0.5">Acreditación abierta y gratuita para asistir a las sesiones en vivo.</p>
-                        </div>
-                        <a href="https://eventos.udesa.edu.ar/159316/detail/igf-argentina-2026.html" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto shrink-0 bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs md:text-sm py-2.5 px-5 rounded-xl transition-all shadow hover:shadow-md flex items-center justify-center gap-2">
-                            <i class="fas fa-ticket"></i> Inscribirme Ahora
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Aclaración Multiactor -->
-                <p class="text-[11px] text-gray-500 italic text-center bg-gray-50 p-3 rounded-xl border border-gray-100 mb-5">
-                    * El evento se desarrolla garantizando la diversidad de perspectivas, sectores y experiencias de acuerdo con el modelo multiactor de Naciones Unidas.
-                </p>
-
-                <!-- Botones de salida -->
-                <div class="flex flex-col sm:flex-row gap-3">
-                    <a href="https://share.google/GAtOJhJCmG5jwFL6m" target="_blank" rel="noopener noreferrer" class="flex-1 bg-slate-100 hover:bg-slate-200 text-gray-700 font-bold py-3 px-4 rounded-xl text-xs md:text-sm flex items-center justify-center gap-2 transition">
-                        <i class="fas fa-location-dot text-primary"></i> ¿Cómo llegar? (UdeSA)
-                    </a>
-                    <button id="btn-entendido-fecha" class="flex-1 bg-gray-800 hover:bg-gray-900 text-white font-extrabold py-3 px-4 rounded-xl shadow transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 ring-gray-600 text-xs md:text-sm">
-                        Continuar navegando
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <!-- MODAL SECTORES / COMITÉ -->
     <div id="sector-modal" class="fixed inset-0 bg-black bg-opacity-70 z-50 flex items-center justify-center p-4 hidden modal-enter">
         <div class="bg-white rounded-2xl shadow-2xl w-full max-w-4xl mx-auto max-h-[90vh] overflow-y-auto">
@@ -1125,44 +1017,9 @@
                 });
             }
 
-            // --- LÓGICA MODAL FECHA TENTATIVA ---
-            const fechaModal = document.getElementById('fecha-modal');
-            const closeFechaBtn = document.getElementById('close-fecha-btn');
-            const btnEntendidoFecha = document.getElementById('btn-entendido-fecha');
-
-            const openFechaModal = () => {
-                if (!fechaModal) return;
-                fechaModal.classList.remove('hidden');
-                setTimeout(() => fechaModal.classList.add('modal-enter-active'), 10);
-            };
-
-            const closeFechaModal = () => {
-                if (!fechaModal) return;
-                fechaModal.classList.remove('modal-enter-active');
-                fechaModal.classList.add('modal-leave-active');
-                setTimeout(() => { 
-                    fechaModal.classList.add('hidden'); 
-                    fechaModal.classList.remove('modal-leave-active'); 
-                }, 200);
-            };
-
-            if (fechaModal) {
-                // Apertura automática 700ms luego de cargar la web
-                setTimeout(openFechaModal, 700);
-
-                if (closeFechaBtn) closeFechaBtn.addEventListener('click', closeFechaModal);
-                if (btnEntendidoFecha) btnEntendidoFecha.addEventListener('click', closeFechaModal);
-
-                // Cierre haciendo clic fuera del modal
-                fechaModal.addEventListener('click', (e) => {
-                    if (e.target === fechaModal) closeFechaModal();
-                });
-            }
-
-            // Manejo global de tecla Escape para todos los modales
+            // Tecla Escape para cerrar el modal de sectores
             document.addEventListener('keydown', (event) => {
                 if (event.key === 'Escape') {
-                    if (fechaModal && !fechaModal.classList.contains('hidden')) closeFechaModal();
                     if (sectorModal && !sectorModal.classList.contains('hidden')) closeSectorModal();
                 }
             });
