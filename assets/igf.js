@@ -88,9 +88,6 @@
 
   /* ---------- Encabezado ---------- */
   var NAV = [
-    { href: home + '#inicio', key: 'nav.home', id: 'home-top' },
-    { href: 'informe-2026.html', key: 'nav.report', id: 'report', highlight: true },
-    { href: home + '#proxima', key: 'nav.next' },
     { href: home + '#comite', key: 'nav.committee' },
     { href: home + '#ejes', key: 'nav.axes' },
     { href: 'jovenes.html', key: 'nav.youth', id: 'youth' },
