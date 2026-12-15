@@ -1,0 +1,16 @@
+{
+  "_instrucciones": "Para publicar algo, copiá el bloque de _plantilla dentro de la lista que corresponda (publicaciones, actividades o propuestas) y completalo. Campos en en/pt son opcionales: si faltan se muestra el texto en español. fecha en formato AAAA-MM-DD. imagen y enlace son opcionales. Las entradas se ordenan de la más nueva a la más vieja automáticamente.",
+  "_plantilla": {
+    "fecha": "2027-03-15",
+    "titulo": { "es": "Título de la entrada", "en": "Entry title", "pt": "Título da entrada" },
+    "resumen": { "es": "Una o dos oraciones que cuenten de qué se trata.", "en": "", "pt": "" },
+    "autores": "Nombre Apellido, Nombre Apellido",
+    "lugar": "Buenos Aires / Online",
+    "enlace": "https://...",
+    "imagen": "nombre-de-la-imagen.jpg",
+    "etiquetas": ["privacidad", "IA"]
+  },
+  "publicaciones": [],
+  "actividades": [],
+  "propuestas": []
+}

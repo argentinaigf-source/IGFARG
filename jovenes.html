@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eje de Juventudes — IGF Argentina</title>
+  <meta name="description" content="Eje de Juventudes de IGF Argentina: el espacio de las juventudes en la gobernanza de Internet. Publicaciones, actividades y propuestas.">
+  <meta name="theme-color" content="#3C4F6D">
+  <link rel="icon" type="image/png" href="imagotipo%20azul%202.png">
+  <script>(function(){try{var t=localStorage.getItem('igf-theme');if(!t)t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t)}catch(e){}window.igfImg=function(i){i.onerror=null;var n=(i.getAttribute('data-n')||'').split(' ').filter(Boolean);var s=(n[0]?n[0][0]:'')+(n.length>1?n[n.length-1][0]:'');i.src='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#3C4F6D"/><text x="50" y="50" dy=".35em" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#fff">'+s+'</text></svg>')}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/igf.css">
+  <style>
+    .youth-hero { background-color: var(--brand-dark); }
+    .chips { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0; }
+    .chips li { background: var(--chip-bg); color: var(--chip-text); font-weight: 600; font-size: .9rem; padding: .45rem .9rem; border-radius: 999px; }
+  </style>
+</head>
+<body data-page="youth" data-title-key="y.pageTitle" id="top">
+  <a class="skip-link" href="#contenido" data-i18n="ui.skip">Saltar al contenido</a>
+  <header id="site-header"></header>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero hero--page dots-bg youth-hero" aria-labelledby="y-title">
+      <div class="container hero__inner">
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff" data-i18n="y.eyebrow">Micrositio de las juventudes</span>
+        <h1 id="y-title" data-i18n="y.title">Eje de Juventudes</h1>
+        <p class="hero__lead" data-i18n="y.lead">Una red federal de jóvenes que debate, investiga y propone sobre el futuro de Internet, y lleva su voz a los espacios nacionales, regionales y globales de gobernanza.</p>
+        <div class="btn-row">
+          <a class="btn btn--light" href="https://forms.gle/Reazt4A6zMftKH1h7" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-hand" aria-hidden="true"></i><span data-i18n="y.cta2">Quiero participar</span><span class="sr-only" data-i18n="ui.newTab">(se abre en una pestaña nueva)</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== QUIÉNES SOMOS ===== -->
+    <section class="section" aria-labelledby="y-about-title">
+      <div class="container two-col">
+        <div>
+          <span class="eyebrow" data-i18n="y.about.eyebrow">Quiénes somos</span>
+          <h2 id="y-about-title" data-i18n="y.about.title">La voz de las juventudes en la gobernanza de Internet</h2>
+          <p data-i18n="y.about.p1">El Eje de Juventudes es el espacio de las y los jóvenes del Foro de Gobernanza de Internet Argentina. Se relanzó el 19 de octubre de 2026, junto a la Reunión Anual, con más de veinte jóvenes y una agenda pensada por y para las juventudes.</p>
+          <p data-i18n="y.about.p2">El desafío ahora es la continuidad: consolidar una red que participe todo el año y lleve sus propuestas a la toma de decisiones multisectorial, desde IGF Argentina hasta los foros regionales y globales.</p>
+          <a href="informe-2026.html#youth"><span data-i18n="y.about.link">Leé las recomendaciones juveniles 2026</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="card">
+          <h3 data-i18n="y.topics.title">Temas que nos mueven</h3>
+          <ul class="chips mt-1">
+            <li data-i18n="y.t1">Privacidad y cifrado</li>
+            <li data-i18n="y.t2">Inteligencia artificial</li>
+            <li data-i18n="y.t3">Desinformación y democracia</li>
+            <li data-i18n="y.t4">Infancias y adolescencias en línea</li>
+            <li data-i18n="y.t5">Infraestructura y conectividad</li>
+            <li data-i18n="y.t6">Derechos digitales</li>
+          </ul>
+          <div class="card__foot">
+            <span data-i18n="y.age">Para jóvenes de 18 a 35 años de todo el país.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de publicaciones/actividades/propuestas: quitada por ahora. Para volver a activarla,
+         reponer el bloque <section id="contenidos"> (el script de abajo y jovenes.json siguen listos). -->
+
+    <!-- ===== PARTICIPAR ===== -->
+    <section id="participar" class="section" aria-labelledby="y-join-title">
+      <div class="container">
+        <article class="feature dots-bg">
+          <div class="feature__body">
+            <h2 id="y-join-title" data-i18n="y.join.title">¿Querés sumarte?</h2>
+            <p data-i18n="y.join.text">Si tenés entre 18 y 35 años y te interesan Internet, la tecnología y la sociedad digital, completá el formulario. También podés proponer una publicación, una actividad o una idea para el próximo encuentro.</p>
+            <div class="btn-row mt-1">
+              <a class="btn btn--light" href="https://forms.gle/Reazt4A6zMftKH1h7" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-hand" aria-hidden="true"></i><span data-i18n="y.cta2">Quiero participar</span><span class="sr-only" data-i18n="ui.newTab">(se abre en una pestaña nueva)</span></a>
+            </div>
+          </div>
+          <div class="feature__stats" style="grid-template-columns:1fr">
+            <div class="stat"><span class="stat__num">+20</span><span class="stat__label" data-i18n="y.st1">jóvenes en el relanzamiento 2026</span></div>
+            <div class="stat"><span class="stat__num">6</span><span class="stat__label" data-i18n="y.st2">sesiones organizadas por jóvenes</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto"></footer>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/igf.js"></script>
+  <script>
+  /* Micrositio: lee jovenes.json y arma cada pestaña. Para publicar, solo se edita jovenes.json. */
+  (function () {
+    var KINDS = ['publicaciones', 'actividades', 'propuestas'];
+    var ICONS = { publicaciones: 'fa-pen-nib', actividades: 'fa-calendar-days', propuestas: 'fa-lightbulb' };
+    if (!document.querySelector('[role="tablist"]')) return; // sección desactivada
+    var data = { publicaciones: [], actividades: [], propuestas: [] };
+
+    function tx(v) {
+      if (v == null) return '';
+      if (typeof v === 'string') return v;
+      return v[IGF.lang()] || v.es || '';
+    }
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
+    }
+    function safeUrl(u) { return /^(https?:\/\/|mailto:|[\w\-./%]+$)/i.test(u || '') ? u : ''; }
+    function fmtDate(d) {
+      if (!d) return '';
+      var dt = new Date(d + 'T12:00:00');
+      if (isNaN(dt)) return esc(d);
+      var loc = { es: 'es-AR', en: 'en-US', pt: 'pt-BR' }[IGF.lang()] || 'es-AR';
+      return dt.toLocaleDateString(loc, { day: 'numeric', month: 'long', year: 'numeric' });
+    }
+
+    function render() {
+      KINDS.forEach(function (kind) {
+        var list = (data[kind] || []).slice().sort(function (a, b) { return (b.fecha || '').localeCompare(a.fecha || ''); });
+        var panel = document.querySelector('[data-panel="' + kind + '"]');
+        document.querySelector('[data-count="' + kind + '"]').textContent = list.length;
+        if (!list.length) {
+          panel.innerHTML = '<div class="empty"><i class="fa-solid ' + ICONS[kind] + '" aria-hidden="true"></i>' +
+            '<h3>' + esc(IGF.t('y.empty.' + kind) || '') + '</h3><p>' + esc(IGF.t('y.empty.text') || '') + '</p></div>';
+          return;
+        }
+        panel.innerHTML = '<div class="grid grid--3">' + list.map(function (it) {
+          var url = safeUrl(it.enlace), img = safeUrl(it.imagen);
+          var tags = (it.etiquetas || []).map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join(' ');
+          var body =
+            (img ? '<img class="post__img" src="' + esc(img) + '" alt="" loading="lazy">' : '') +
+            '<div class="post__meta">' + (it.fecha ? '<time datetime="' + esc(it.fecha) + '">' + fmtDate(it.fecha) + '</time>' : '') +
+              (it.lugar ? '<span>· ' + esc(it.lugar) + '</span>' : '') + '</div>' +
+            '<h3>' + esc(tx(it.titulo)) + '</h3>' +
+            (tx(it.resumen) ? '<p>' + esc(tx(it.resumen)) + '</p>' : '') +
+            (it.autores ? '<p class="muted" style="font-size:.9rem;margin:0">' + esc(it.autores) + '</p>' : '') +
+            (tags ? '<div>' + tags + '</div>' : '') +
+            (url ? '<span class="card__cta">' + esc(IGF.t('y.more') || 'Ver más') + ' <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>' : '');
+          return url
+            ? '<a class="card post" href="' + esc(url) + '"' + (/^https?:/i.test(url) ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + body + '</a>'
+            : '<article class="card post">' + body + '</article>';
+        }).join('') + '</div>';
+      });
+    }
+
+    /* Pestañas accesibles (flechas, Inicio, Fin) */
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { select(tab); });
+      tab.addEventListener('keydown', function (e) {
+        var n = null;
+        if (e.key === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+        if (e.key === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (e.key === 'Home') n = tabs[0];
+        if (e.key === 'End') n = tabs[tabs.length - 1];
+        if (n) { e.preventDefault(); select(n, true); }
+      });
+    });
+
+    render();
+    document.addEventListener('igf:lang', render);
+    fetch('jovenes.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (json) { if (json) { KINDS.forEach(function (k) { data[k] = Array.isArray(json[k]) ? json[k] : []; }); render(); } })
+      .catch(function () { /* sin datos: se muestran los estados vacíos */ });
+  })();
+  </script>
+</body>
+</html>
